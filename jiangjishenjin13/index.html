@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>将鸡伸进13里视频_养殖纪实影像_生态土鸡品牌</title>
+<meta name="description" content="将鸡伸进13里视频专题页，展示生态散养土鸡的养殖纪实影像、品种档案、科普解析与品牌故事，提供真实可信的农场影像记录。">
+<meta name="keywords" content="将鸡伸进13里视频,养殖纪实影像,生态土鸡,散养农场,土鸡品种">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f4e;
+  --brand-dark:#1d4a33;
+  --brand-light:#6fae8a;
+  --accent:#d9873f;
+  --accent-soft:#f3e2cf;
+  --ink:#1f2a26;
+  --muted:#5c6b64;
+  --line:#dbe4de;
+  --bg:#f6f9f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,42,38,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;font-weight:700}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{color:var(--muted)}
+.section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .tag{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;
+  color:var(--accent);font-weight:700;margin-bottom:.6rem;
+}
+.section-head p{margin-top:.8rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,249,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+nav.main-nav ul{
+  display:flex;gap:1.4rem;list-style:none;font-size:.95rem;font-weight:500;
+}
+nav.main-nav a{padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-color:var(--brand)}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;
+  color:var(--brand-dark);cursor:pointer;
+}
+@media(max-width:820px){
+  .nav-toggle{display:block}
+  nav.main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.6rem 0;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:0 1.2rem}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav li:last-child{border-bottom:none}
+  nav.main-nav a{display:block;padding:.8rem 0}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1d4a33 0%,#2f6f4e 60%,#3f8462 100%);
+  color:#eaf4ee;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);
+  align-items:center;padding:clamp(2.5rem,6vw,4.5rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.6rem,3.6vw,2.6rem);
+  color:#fff;margin-bottom:1rem;letter-spacing:.01em;
+}
+.hero p{color:#cfe4d8;max-width:34rem;margin-bottom:1.4rem}
+.hero .cta-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.7rem 1.5rem;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:.2s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c1752f}
+.btn-ghost{background:transparent;color:#eaf4ee;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.12)}
+.hero-media{
+  border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 18px 50px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:1.8rem;
+}
+.hero-stats div{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);
+  border-radius:12px;padding:.8rem .6rem;text-align:center;
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#b9d6c6}
+@media(max-width:820px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-media{order:-1}
+}
+
+/* feature cards */
+.cards{
+  display:grid;gap:1.4rem;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:0 14px 34px rgba(31,42,38,.14);
+  border-color:var(--brand-light);
+}
+.card .ico{
+  width:2.6rem;height:2.6rem;border-radius:12px;
+  background:var(--accent-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:700;margin-bottom:1rem;
+}
+.card h3{margin-bottom:.5rem;color:var(--brand-dark)}
+
+/* gallery / filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--muted);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.gallery{
+  display:grid;gap:1.3rem;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+}
+.g-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.g-item:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(31,42,38,.13)}
+.g-item .thumb{position:relative;aspect-ratio:16/10;overflow:hidden}
+.g-item .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.g-item:hover .thumb img{transform:scale(1.05)}
+.g-item .badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(29,74,51,.86);
+  color:#fff;font-size:.72rem;padding:.2rem .6rem;border-radius:999px;
+}
+.g-item .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.g-item h3{font-size:1.02rem;color:var(--ink)}
+.g-item p{font-size:.88rem}
+.g-meta{margin-top:auto;display:flex;align-items:center;gap:.8rem;font-size:.8rem;color:var(--muted)}
+.g-meta .like{
+  background:none;border:none;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.28rem;font-size:.82rem;padding:.2rem .1rem;
+}
+.g-meta .like.liked{color:var(--accent);font-weight:700}
+.g-meta .fav{
+  background:none;border:none;cursor:pointer;color:var(--muted);
+  font-size:.82rem;display:inline-flex;align-items:center;gap:.28rem;
+}
+.g-meta .fav.on{color:var(--brand);font-weight:700}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--muted)}
+
+/* about editorial */
+.split{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{margin-bottom:1rem}
+.split p+p{margin-top:.9rem}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+
+/* timeline */
+.timeline{position:relative;margin-top:2rem;padding-left:1.4rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding:0 0 1.8rem 1.4rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.95rem;top:.35rem;
+  width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--brand);border:3px solid var(--bg);
+  box-shadow:0 0 0 1px var(--brand-light);
+}
+.tl-item h3{font-size:1rem;color:var(--brand-dark);margin-bottom:.3rem}
+.tl-item .year{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:.08em}
+
+/* faq */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;cursor:pointer;
+  padding:1.05rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.92rem}
+
+/* newsletter/comment */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.form-row{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.form-row input{
+  flex:1 1 220px;padding:.72rem 1rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;color:var(--ink);
+}
+.form-row input:focus{outline:2px solid var(--brand-light);border-color:var(--brand-light)}
+.comment-list{margin-top:1.4rem;display:flex;flex-direction:column;gap:1rem}
+.comment{
+  display:flex;gap:.8rem;padding:1rem;border:1px solid var(--line);
+  border-radius:12px;background:#fbfdfc;
+}
+.avatar{
+  width:2.5rem;height:2.5rem;border-radius:50%;flex:0 0 auto;
+  background:var(--brand-light);color:#fff;display:grid;place-items:center;font-weight:700;
+}
+.comment .name{font-weight:700;font-size:.92rem}
+.comment .txt{font-size:.9rem;color:var(--muted)}
+.comment .time{font-size:.76rem;color:#93a29a;margin-top:.3rem}
+.hidden-comments{display:none}
+
+/* footer */
+footer.site{
+  background:var(--brand-dark);color:#c8dfd2;
+  padding:clamp(2.2rem,5vw,3.2rem) 0 1.4rem;margin-top:2rem;
+}
+.foot-grid{
+  display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;
+  padding-bottom:1.8rem;border-bottom:1px solid rgba(255,255,255,.14);
+}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site p,footer.site a{color:#a9c8b8;font-size:.9rem}
+footer.site ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+footer.site a:hover{color:#fff}
+.copy{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;padding-top:1.2rem;font-size:.82rem;color:#8fb0a0}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast + back top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:60;
+  width:2.8rem;height:2.8rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{background:var(--brand-dark)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,32,26,.55);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;
+  padding:1.8rem;box-shadow:0 20px 60px rgba(0,0,0,.3);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(10px);opacity:.6}to{transform:none;opacity:1}}
+.modal h3{color:var(--brand-dark);margin-bottom:.6rem}
+.modal p{font-size:.92rem;margin-bottom:1rem}
+.modal .btn{width:100%}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-bar">
+    <div class="logo"><span class="dot"></span>将鸡伸进13里视频</div>
+    <button class="nav-toggle" id="navToggle" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#archive">影像档案</a></li>
+        <li><a href="#breed">品种科普</a></li>
+        <li><a href="#journey">养殖足迹</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">影像社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <h1>将鸡伸进13里视频：一场关于生态散养的真实影像记录</h1>
+      <p>「将鸡伸进13里视频」是一档以散养土鸡养殖为主题的影像纪实项目。我们用镜头走进山谷、竹林与果园，把每一只土鸡的生长轨迹拍成可以回看的画面，让养殖过程不再只是口耳相传的经验，而是清晰可见的影像档案。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#archive">浏览影像档案</a>
+        <a class="btn btn-ghost" href="#story">了解品牌缘起</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>13</strong><span>公里生态放养带</span></div>
+        <div><strong>180+</strong><span>日出栏实拍记录</span></div>
+        <div><strong>6</strong><span>年持续影像跟踪</span></div>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=900&q=70" alt="山谷林间的散养土鸡在自然环境中活动，养殖纪实影像拍摄场景" loading="eager" width="900" height="600">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="story">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">BRAND STORY</span>
+      <h2>把养殖过程拍成影像，让品质有迹可循</h2>
+      <p>「将鸡伸进13里视频」最初只是一次随手记录：农场主把手机架在竹篱边，拍下清晨鸡群出圈觅食的样子。后来这些画面被整理成系列影像，逐渐形成一套完整的养殖纪实体系，也成为品牌最朴素的自我介绍。</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ico">纪</div>
+        <h3>真实记录的影像原则</h3>
+        <p>所有养殖纪实镜头均来自农场日常，不摆拍、不替换场景。影像档案按批次归档，记录鸡群的活动范围、觅食时段与栖架环境，让「将鸡伸进13里视频」里的每一帧都能对应到真实的养殖时间线。</p>
+      </article>
+      <article class="card">
+        <div class="ico">域</div>
+        <h3>13里放养带的由来</h3>
+        <p>农场沿山谷溪流划出约13里长的生态放养带，林下草坡、果木与浅溪交错分布。鸡群在放养带内自由活动，养殖纪实影像把这条路线逐段拍下，形成可查证的散养土鸡活动地图。</p>
+      </article>
+      <article class="card">
+        <div class="ico">信</div>
+        <h3>看得见的品质表达</h3>
+        <p>我们相信影像比口号更有说服力。「将鸡伸进13里视频」用连续跟拍替代单张照片，用长期档案替代一次性宣传，让关注生态土鸡的消费者可以反复回看、逐段比对。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="archive" style="background:#eef4f0;">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">VIDEO ARCHIVE</span>
+      <h2>养殖纪实影像档案</h2>
+      <p>按主题筛选影像片段，点击喜欢可以留下你的态度，收藏后会自动保存在当前页面的浏览状态中。每一条影像都配有具体的场景说明与拍摄时段。</p>
+    </div>
+    <div class="filter-bar" role="tablist" aria-label="影像分类筛选">
+      <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部影像</button>
+      <button class="chip" data-filter="morning" role="tab" aria-selected="false">清晨出圈</button>
+      <button class="chip" data-filter="forage" role="tab" aria-selected="false">林下觅食</button>
+      <button class="chip" data-filter="habitat" role="tab" aria-selected="false">栖架环境</button>
+    </div>
+    <div class="gallery" id="gallery">
+      <article class="g-item" data-cat="morning">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?auto=format&fit=crop&w=800&q=70" alt="清晨鸡群走出鸡舍的养殖纪实影像画面" loading="lazy" width="800" height="500">
+          <span class="badge">清晨出圈</span>
+        </div>
+        <div class="body">
+          <h3>06:10 山谷第一缕光里的出圈记录</h3>
+          <p>天刚亮，鸡群顺着坡道走向林下草地。镜头的第一段画面记录了将鸡伸进13里视频的开场镜头。</p>
+          <div class="g-meta">
+            <button class="like" aria-label="点赞">♡ <span>128</span></button>
+            <button class="fav" aria-label="收藏">☆ 收藏</button>
+            <span>时长 03:24</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="g-item" data-cat="forage">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1563281577-a7be47e20db9?auto=format&fit=crop&w=800&q=70" alt="林下草地散养土鸡自由觅食的生态养殖场景" loading="lazy" width="800" height="500">
+          <span class="badge">林下觅食</span>
+        </div>
+        <div class="body">
+          <h3>林下觅食：草籽与昆虫的日常</h3>
+          <p>放养带内的草坡是鸡群最常停留的区域。影像连续跟拍半小时，完整记录散养土鸡的觅食节律。</p>
+          <div class="g-meta">
+            <button class="like" aria-label="点赞">♡ <span>96</span></button>
+            <button class="fav" aria-label="收藏">☆ 收藏</button>
+            <span>时长 05:02</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="g-item" data-cat="habitat">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1569254995031-9c0c7c8b8d4a?auto=format&fit=crop&w=800&q=70" alt="散养鸡舍栖架与自然通风环境的养殖纪实镜头" loading="lazy" width="800" height="500">
+          <span class="badge">栖架环境</span>
+        </div>
+        <div class="body">
+          <h3>栖架与通风：鸡舍环境全记录</h3>
+          <p>鸡舍采用竹木栖架与自然通风结构，影像逐一展示栖架高度、间距与夜间停留情况。</p>
+          <div class="g-meta">
+            <button class="like" aria-label="点赞">♡ <span>74</span></button>
+            <button class="fav" aria-label="收藏">☆ 收藏</button>
+            <span>时长 04:18</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="g-item" data-cat="forage">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1612170153139-6f881ff067e0?auto=format&fit=crop&w=800&q=70" alt="果园中散养土鸡在林间活动的生态养殖画面" loading="lazy" width="800" height="500">
+          <span class="badge">林下觅食</span>
+        </div>
+        <div class="body">
+          <h3>果园轮牧：一段可回看的放养路线</h3>
+          <p>放养带按季节在果园与草坡之间轮换，影像完整记录轮牧路线与时间节点，方便核对养殖周期。</p>
+          <div class="g-meta">
+            <button class="like" aria-label="点赞">♡ <span>112</span></button>
+            <button class="fav" aria-label="收藏">☆ 收藏</button>
+            <span>时长 06:40</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="g-item" data-cat="morning">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1610990526929-5ffa8f5f1c1b?auto=format&fit=crop&w=800&q=70" alt="晨雾中的山谷生态农场与散养土鸡活动场景" loading="lazy" width="800" height="500">
+          <span class="badge">清晨出圈</span>
+        </div>
+        <div class="body">
+          <h3>晨雾散场：放养带的第一段路</h3>
+          <p>雾还没散，鸡群已经沿固定路线出发。这是将鸡伸进13里视频里被反复回看的一段空镜。</p>
+          <div class="g-meta">
+            <button class="like" aria-label="点赞">♡ <span>143</span></button>
+            <button class="fav" aria-label="收藏">☆ 收藏</button>
+            <span>时长 02:56</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="g-item" data-cat="habitat">
+        <div class="thumb">
+          <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?auto=format&fit=crop&w=800&q=70" alt="夜间鸡舍内部栖架结构与散养土鸡休息画面" loading="lazy" width="800" height="500">
+          <span class="badge">栖架环境</span>
+        </div>
+        <div class="body">
+          <h3>入夜之前的栖架检查</h3>
+          <p>傍晚归圈后逐架检查，影像记录栖架清洁、垫料更换与通风口的日常维护流程。</p>
+          <div class="g-meta">
+            <button class="like" aria-label="点赞">♡ <span>61</span></button>
+            <button class="fav" aria-label="收藏">☆ 收藏</button>
+            <span>时长 03:50</span>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="empty-tip" id="emptyTip">当前分类暂无影像，换个标签看看吧。</p>
+  </div>
+</section>
+
+<section class="section" id="breed">
+  <div class="container split">
+    <div>
+      <span class="tag" style="display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--accent);font-weight:700;margin-bottom:.6rem;">BREED NOTES</span>
+      <h2>品种科普：影像之外的土鸡档案</h2>
+      <p>影像能记录过程，但要真正理解散养土鸡，还需要一份清晰的品种档案。将鸡伸进13里视频为常见的地方土鸡品种整理了生长周期、外貌特征与习性说明，配合影像画面阅读，更容易建立整体认知。</p>
+      <p>放养带内以适应性强的本地黄羽鸡为主，羽色偏金黄，体型紧凑，活动量大，善于在林下短距离奔跑。清晨与傍晚是活动高峰，正午多在树荫下休息，这一节律在影像档案中有明显体现。</p>
+      <p>品种档案并非背书式宣传，而是帮助观看者建立参照：看到某段影像中鸡群的状态，就能对应到它大约的生长阶段和日常习性。</p>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=800&q=70" alt="生态农场中黄羽土鸡的外貌特征特写，散养土鸡品种档案配图" loading="lazy" width="800" height="560">
+    </div>
+  </div>
+</section>
+
+<section class="section" id="journey" style="background:#eef4f0;">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">FOOTPRINT</span>
+      <h2>养殖足迹：六年的影像时间线</h2>
+      <p>把零散镜头整理成时间线，是将鸡伸进13里视频坚持下来的一件事。每一年都有新的片段被补进档案，也都有旧画面被重新标注。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="year">2020</div>
+        <h3>第一段手机竖屏记录</h3>
+        <p>农场主用手机拍下鸡群清晨出圈的第一条竖屏影像，画面抖动，却意外成为整个影像项目的起点。</p>
+      </div>
+      <div class="tl-item">
+        <div class="year">2021</div>
+        <h3>放养带路线分段归档</h3>
+        <p>沿13里放养带逐段拍摄，建立路线编号与场景标签，开始有意识地为散养土鸡留存可回看的路径记录。</p>
+      </div>
+      <div class="tl-item">
+        <div class="year">2022</div>
+        <h3>栖架环境与夜间影像补齐</h3>
+        <p>增加鸡舍内部与夜间栖架的拍摄，让白天觅食与夜间休息形成完整闭环，养殖纪实的内容结构更加清晰。</p>
+      </div>
+      <div class="tl-item">
+        <div class="year">2023</div>
+        <h3>轮牧路线全程跟拍</h3>
+        <p>按季节记录果园与草坡之间的轮牧过程，影像档案首次覆盖完整的放养周期。</p>
+      </div>
+      <div class="tl-item">
+        <div class="year">2024</div>
+        <h3>影像社区开放浏览</h3>
+        <p>影像档案对外开放浏览，观看者可以按主题筛选、点赞与收藏，将鸡伸进13里视频逐渐形成稳定的观看群体。</p>
+      </div>
+      <div class="tl-item">
+        <div class="year">2026</div>
+        <h3>持续更新中的纪实影像库</h3>
+        <p>目前档案仍在持续更新，新批次养殖影像按周归档，旧画面同步补充场景说明，保持内容与养殖实际同步。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">FAQ</span>
+      <h2>关于影像档案的常见问答</h2>
+      <p>点击问题展开答案，帮助你更顺畅地浏览将鸡伸进13里视频的全部内容。</p>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">影像档案里的片段是真实拍摄的吗？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>所有片段均来自农场日常拍摄，按批次与日期归档，画面中的场景、栖架与放养路线都可与养殖记录对应，不做场景替换。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么叫「13里」放养带？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>放养带沿山谷溪流铺开，全长约13里，覆盖林下草坡、果园与浅溪三类地形，是鸡群日常活动的主要范围，也是影像拍摄的核心区域。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">点赞和收藏会保存吗？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>点赞数字会即时变化，收藏状态在当前页面内保持显示。刷新页面后状态会重置，属于前端演示性质的状态切换。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">影像多久更新一次？<span class="arrow">▼</span></button>
+        <div class="faq-a"><p>新批次养殖影像通常按周归档，轮牧与季节变化相关的内容会在对应时段集中补充，旧画面也会同步更新场景说明。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="community" style="background:#eef4f0;">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">COMMUNITY</span>
+      <h2>影像社区：留下你的观看记录</h2>
+      <p>浏览完影像档案，可以在下方留言说说你最关注哪一类画面。我们会在后续拍摄中参考大家的关注点，补充更多散养土鸡的纪实片段。</p>
+    </div>
+    <div class="panel">
+      <h3>写下你的观看感受</h3>
+      <p style="margin-top:.4rem;font-size:.92rem;">留言仅用于展示，不涉及账号登录。</p>
+      <div class="form-row">
+        <input type="text" id="commentInput" placeholder="例如：想看更多林下觅食的镜头" aria-label="留言内容">
+        <button class="btn btn-primary" id="commentBtn" type="button">发布留言</button>
+      </div>
+      <div class="comment-list" id="commentList">
+        <div class="comment">
+          <div class="avatar">林</div>
+          <div>
+            <div class="name">林间观察者</div>
+            <div class="txt">栖架环境那一段拍得很细，第一次看到鸡舍内部的结构，比想象中讲究。</div>
+            <div class="time">2026-11-28</div>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar">禾</div>
+          <div>
+            <div class="name">禾下土</div>
+            <div class="txt">果园轮牧的路线记录很实用，建议后续补一段 GPS 轨迹示意，方便对照影像看。</div>
+            <div class="time">2026-11-30</div>
+          </div>
+        </div>
+        <div class="comment hidden-comments">
+          <div class="avatar">山</div>
+          <div>
+            <div class="name">山雨来</div>
+            <div class="txt">清晨出圈的空镜很有氛围，反复看了好几遍，希望多拍一点季节变化的对比。</div>
+            <div class="time">2026-12-01</div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:1rem;">
+        <button class="btn btn-ghost" id="expandComments" type="button" style="color:var(--brand-dark);border-color:var(--line);">展开更多留言</button>
+      </div>
+      <div style="margin-top:1.2rem;display:flex;gap:.7rem;flex-wrap:wrap;">
+        <button class="btn btn-ghost" id="copyLink" type="button" style="color:var(--brand-dark);border-color:var(--line);">复制本页链接</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button" style="color:var(--brand-dark);border-color:var(--line);">分享影像专题</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>将鸡伸进13里视频</h3>
+        <p>以影像记录生态散养土鸡的日常，把养殖过程拍成可以回看的档案。将鸡伸进13里视频，专注养殖纪实影像与散养土鸡品种科普。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#archive">影像档案</a></li>
+          <li><a href="#breed">品种科普</a></li>
+          <li><a href="#journey">养殖足迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>影像主题</h3>
+        <ul>
+          <li><a href="#archive">清晨出圈</a></li>
+          <li><a href="#archive">林下觅食</a></li>
+          <li><a href="#archive">栖架环境</a></li>
+          <li><a href="#community">影像社区</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 将鸡伸进13里视频 · 养殖纪实影像专题</span>
+      <span>影像内容为养殖纪实记录</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">分享影像专题</h3>
+    <p>把「将鸡伸进13里视频」的养殖纪实影像专题分享给更多关注生态散养土鸡的朋友。</p>
+    <button class="btn btn-primary" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 820){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 影像筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var items = document.querySelectorAll('.g-item');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      items.forEach(function(item){
+        var match = (f === 'all' || item.dataset.cat === f);
+        item.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = Math.max(0, n - 1);
+        btn.firstChild.nodeValue = '♡ ';
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        span.textContent = n + 1;
+        btn.firstChild.nodeValue = '♥ ';
+        showToast('感谢点赞，影像已记录你的态度');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      a.style.maxHeight = isOpen ? a.scrollHeight + 'px' : '0';
+    });
+  });
+
+  /* 评论发布 */
+  var commentInput = document.getElementById('commentInput');
+  var commentBtn = document.getElementById('commentBtn');
+  var commentList = document.getElementById('commentList');
+  commentBtn.addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(!val){
+      showToast('请先输入留言内容');
+      commentInput.focus();
+      return;
+    }
+    var wrap = document.createElement('div');
+    wrap.className = 'comment';
+    var av = document.createElement('div');
+    av.className = 'avatar';
+    av.textContent = '访';
+    var body = document.createElement('div');
+    var name = document.createElement('div');
+    name.className = 'name';
+    name.textContent = '访客';
+    var txt = document.createElement('div');
+    txt.className = 'txt';
+    txt.textContent = val;
+    var time = document.createElement('div');
+    time.className = 'time';
+    time.textContent = '2026-12-03';
+    body.appendChild(name);
+    body.appendChild(txt);
+    body.appendChild(time);
+    wrap.appendChild(av);
+    wrap.appendChild(body);
+    commentList.appendChild(wrap);
+    commentInput.value = '';
+    showToast('留言已发布');
+  });
+
+  /* 展开更多留言 */
+  var expandBtn = document.getElementById('expandComments');
+  var expanded = false;
+  expandBtn.addEventListener('click', function(){
+    expanded = !expanded;
+    commentList.querySelectorAll('.hidden-comments').forEach(function(c){
+      c.style.display = expanded ? 'flex' : 'none';
+    });
+    expandBtn.textContent = expanded ? '收起留言' : '展开更多留言';
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalMask.classList.add('open');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('open');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('open'); }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "将鸡伸进13里视频",
+  "url": "https://example.com/",
+  "description": "将鸡伸进13里视频养殖纪实影像专题，记录生态散养土鸡的日常、品种科普与养殖足迹。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "将鸡伸进13里视频",
+    "description": "专注生态散养土鸡养殖纪实影像与品种科普的品牌影像专题。"
+  }
+}
+</script>
+
+</body>
+</html>
